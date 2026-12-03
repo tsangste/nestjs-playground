@@ -1,4 +1,4 @@
-ARG IMAGE=node:24.22.3-alpine
+ARG IMAGE=node:24.23.0-alpine
 
 ### STAGE Restore ###
 FROM $IMAGE AS base
